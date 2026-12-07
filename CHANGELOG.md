@@ -1,1 +1,1 @@
-- Fixed block outlines not showing up on double slabs
+- Updated to Minecraft 26.4
